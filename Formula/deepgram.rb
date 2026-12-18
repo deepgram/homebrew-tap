@@ -8,8 +8,8 @@ class Deepgram < Formula
 
   desc "Official Deepgram CLI for speech recognition and audio intelligence"
   homepage "https://github.com/deepgram/cli"
-  url "https://files.pythonhosted.org/packages/bf/30/547f8fbd164575f5c1bd658ead05d1b16c496fb10ff11a003f6966a7864d/deepctl-0.5.0.tar.gz"
-  sha256 "ad58918ffe302a34a5be7ea84f5d3eb4138ed36c84fa4bfc9e86dc1e6512f1d1"
+  url "https://files.pythonhosted.org/packages/78/07/6788d504215d9a00f27127ddedbff78563c86428e2419e0efd8653ec2eda/deepctl-0.5.1.tar.gz"
+  sha256 "7c65b2ae5358da5f2f82b175f384ba9b8cd368782e255d82f9835072fa066d54"
   license "MIT"
 
   # Build-time deps for the `cryptography` and `pydantic_core` resources,
@@ -43,8 +43,8 @@ class Deepgram < Formula
   end
 
   resource "certifi" do
-    url "https://files.pythonhosted.org/packages/fd/11/b524cbd9bbdaca58608e4cf4053fd463417549e1959fa8d3aa18319f9555/certifi-2026.10.23.tar.gz"
-    sha256 "a9895e6e2758b371e0545e321a3a8fd1fcfd9829ada8824a936dfb16aaaf36cd"
+    url "https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz"
+    sha256 "af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e"
   end
 
   resource "cffi" do
@@ -53,8 +53,8 @@ class Deepgram < Formula
   end
 
   resource "charset-normalizer" do
-    url "https://files.pythonhosted.org/packages/33/1c/f41d4e74c28ab327ff3acd36053f7ea506c55872d7a90b0fa71aa3ab0c89/charset_normalizer-3.5.2.tar.gz"
-    sha256 "39de2a259fc954455c57274dc94c79d5842774e1247a016aff30bc0efed0f4ef"
+    url "https://files.pythonhosted.org/packages/c2/c3/cae6d3bdefd96a941ffc247c714ac4babc488a69012e11c058f6c17c6c47/charset_normalizer-3.5.3.tar.gz"
+    sha256 "a250888753faa289e2997962fbb17c4960cbdb58575533ca6fceee68c224bdff"
   end
 
   resource "click" do
@@ -63,153 +63,153 @@ class Deepgram < Formula
   end
 
   resource "cryptography" do
-    url "https://files.pythonhosted.org/packages/9d/af/182eb91b0df3fe75c4d9f26fe70684569566745f6ba7e5c9c73a862c5252/cryptography-50.0.2.tar.gz"
-    sha256 "7b46165bb56eb4704e2eaaf86f3c940d19154535d9b0ca7d6d590b04060e00d5"
+    url "https://files.pythonhosted.org/packages/e5/a7/3c9b78fd33e9c264b88fb9233dba784eb3516c892386b404f93e4cb5c68b/cryptography-51.0.1.tar.gz"
+    sha256 "1f763c5bcb70bd3edcf94ba085ea576de3e1f8ca77703b7c06838a67762d7483"
   end
 
   resource "deepctl-cmd-api" do
-    url "https://files.pythonhosted.org/packages/a4/bd/8b88c6addbb6a42f4ca22987839eb50e47c4ba1c075d17ccdbbf9cdd9eb9/deepctl_cmd_api-0.5.0.tar.gz"
-    sha256 "ad4c3962314809649199a23b8b28fdc5298f90a788e0d81a773c891c14ad00ca"
+    url "https://files.pythonhosted.org/packages/7b/1c/b90ed7eea86e375396e854e0a20a0da831d4ca26e6154d8c32ec209f428c/deepctl_cmd_api-0.5.1.tar.gz"
+    sha256 "1b08e90625f209fd066a13cf029f4858afad411ba1c9b77c8359dc9e0ff0b578"
   end
 
   resource "deepctl-cmd-billing" do
-    url "https://files.pythonhosted.org/packages/fd/cf/0ac8e1c092c8d9c2408ae4f6a15b7fe041cf4b176049a9baadb629fd84ec/deepctl_cmd_billing-0.5.0.tar.gz"
-    sha256 "f28b05695bb9f1db39d70eeec828c67e10578936b31a0b16a99a087455c2f754"
+    url "https://files.pythonhosted.org/packages/bf/9e/5a2bfc8703e43260d0fcda3509a1d82c1bcd875be212933b9ea19f15d5b5/deepctl_cmd_billing-0.5.1.tar.gz"
+    sha256 "cad7993db57feecbda3b5dbc01b1187bdb0bbdc5ce5419c60bcb510ca5a5b338"
   end
 
   resource "deepctl-cmd-completion" do
-    url "https://files.pythonhosted.org/packages/de/43/b5dfe461520c002387994251eb3e57dc60df424f066559ecb7f6f3754bdb/deepctl_cmd_completion-0.5.0.tar.gz"
-    sha256 "34a72035ecbbb5203363d212321ccf17f7b7707a5915b55c925e4eeb43df9054"
+    url "https://files.pythonhosted.org/packages/a9/a3/b7f6a56fa07741b7681ba34b209a0bfdec274281030af9a1f8c65785f4e2/deepctl_cmd_completion-0.5.1.tar.gz"
+    sha256 "f6e2a6c0b20b75d52181d5ea546faca5f5fa1710a5d97ec1b63ac0b2224eca9c"
   end
 
   resource "deepctl-cmd-debug" do
-    url "https://files.pythonhosted.org/packages/5a/9d/f9f1398763b73d4b7df9f0874115d42c88927685a7f52e86addc8bf3173c/deepctl_cmd_debug-0.5.0.tar.gz"
-    sha256 "c7cd3fd723fa2f56611a4c9f7024cf11706200674a3e87a473f0ecd9a17c0d30"
+    url "https://files.pythonhosted.org/packages/e0/0c/f9234633874ed92b7d1f81d5cb17758ea061b257ee845b773d382f11fc54/deepctl_cmd_debug-0.5.1.tar.gz"
+    sha256 "223dc57b039fabaafd79a45595bc081684148b6b8b98d6011fff23eba752a1ee"
   end
 
   resource "deepctl-cmd-debug-audio" do
-    url "https://files.pythonhosted.org/packages/7c/3a/4e10a052af39e86bbf4b63acdba1c3624ed879c0744122cb5d68ddbeb2f3/deepctl_cmd_debug_audio-0.5.0.tar.gz"
-    sha256 "5ed76663834ee8466b4ec370face2bd1300fae906fb6b6fb7afb3e0a2deb601f"
+    url "https://files.pythonhosted.org/packages/d7/1d/db1debe8bef1603804198118efa6b1c53e5fc1ffca44cdee177c541d8950/deepctl_cmd_debug_audio-0.5.1.tar.gz"
+    sha256 "fcee4a58b2f8568b1873743ee397be059a7329bf6fd66a478585664105ba22f3"
   end
 
   resource "deepctl-cmd-debug-browser" do
-    url "https://files.pythonhosted.org/packages/d3/2e/dbcb18ce36b4a01246eb2c055d48a1e7569713ba5e194bfd79d864c098cd/deepctl_cmd_debug_browser-0.5.0.tar.gz"
-    sha256 "0f22f00f2b9f772cae40238603d82b45dbe07fc6300e43caff050e3983e3be90"
+    url "https://files.pythonhosted.org/packages/e7/da/53e456e06441666b5fd6ff5c157b68ebf703bd3c719d2c716ce0bd45478a/deepctl_cmd_debug_browser-0.5.1.tar.gz"
+    sha256 "624dadfc70c2131c02ea1a18f21420fa26c439a15aab05e20c4a878ea541a0b9"
   end
 
   resource "deepctl-cmd-debug-network" do
-    url "https://files.pythonhosted.org/packages/4c/da/3e9c9433a432175aecc9e2fba4a776cfe1503725710f218e7cf502856e52/deepctl_cmd_debug_network-0.5.0.tar.gz"
-    sha256 "438f28c929006c2cb8b43d6f4a477390c05269480c97775abd9c24a722352abb"
+    url "https://files.pythonhosted.org/packages/80/f6/bcf26e5eadf252049f051465304feb5fa8fc0f85c9b724066546c499d52f/deepctl_cmd_debug_network-0.5.1.tar.gz"
+    sha256 "b4e90995cd58c7fc4bd1fd9a27ad7b5345e6f52a9b65a98714484699ed18c4ea"
   end
 
   resource "deepctl-cmd-debug-probe" do
-    url "https://files.pythonhosted.org/packages/d5/7d/053ad71c4e44e1d0a8afe7a07ae44ef7742b69c18d28ad5367b9aadc596b/deepctl_cmd_debug_probe-0.5.0.tar.gz"
-    sha256 "60d4276b0c02d3b16a7a2de5f88b013050c41a38e94cf57179d945af20f8e904"
+    url "https://files.pythonhosted.org/packages/78/11/5840e79a8dc1fdc202983c38e14686375bae2dc8ae016ca87118f0ad2c13/deepctl_cmd_debug_probe-0.5.1.tar.gz"
+    sha256 "fd7dac556e66ad7c3607cf66998e7ead47745b1941bc982d8eff10fed17b0e0b"
   end
 
   resource "deepctl-cmd-debug-toolkit" do
-    url "https://files.pythonhosted.org/packages/81/81/5f89cfe5e16f4057f14e9f4368a0a9f7fcf7167be9e61fc650afef5b3361/deepctl_cmd_debug_toolkit-0.5.0.tar.gz"
-    sha256 "636f3eadfa267bb0c33948a1c0b802178eac9a50544ab63d2863a347df458450"
+    url "https://files.pythonhosted.org/packages/84/7f/a2b266382adc55df92db1c3baa3413f094db3429a75ae02c341a8e0b66a8/deepctl_cmd_debug_toolkit-0.5.1.tar.gz"
+    sha256 "e3e916ae1c81850882a2c94388027d2da4c8291d4c4917eeae83409113e78758"
   end
 
   resource "deepctl-cmd-ffprobe" do
-    url "https://files.pythonhosted.org/packages/32/aa/21a0dd6d9fb3d31471aa9ce81215fadb89f8c3bd11378a6d5fced1affbfa/deepctl_cmd_ffprobe-0.5.0.tar.gz"
-    sha256 "5702f55396edf34828cb99a948228ef702aed1cf77c1612b47dd5361a8cf9a64"
+    url "https://files.pythonhosted.org/packages/80/62/cefc444d55a2d618e8324b5b29f8f6d9aa86a8cf34038f8e7516427debc5/deepctl_cmd_ffprobe-0.5.1.tar.gz"
+    sha256 "d91787b06d8e6c7c83ea186af4e230dbf9c55f9ccd34c936053c01f05b90ee2a"
   end
 
   resource "deepctl-cmd-init" do
-    url "https://files.pythonhosted.org/packages/1b/c9/561ff66b3040b53c824958bcaa33a1564144e7583d0f35d7971b723511ce/deepctl_cmd_init-0.5.0.tar.gz"
-    sha256 "9917c24c0a8a12dca6bc281ac7b08bb50c2f128ab3b6c5bae64efac624b53812"
+    url "https://files.pythonhosted.org/packages/29/d5/e332e3395fa89ac34c99bcfa77e90247e56a6a1cb35393ce431c9d26c109/deepctl_cmd_init-0.5.1.tar.gz"
+    sha256 "8ce6abc43fdd9672ffc6f36323e88087484cede32b0929977851a39d01e45edc"
   end
 
   resource "deepctl-cmd-keys" do
-    url "https://files.pythonhosted.org/packages/c0/4e/e24ff156f150cdce4969797930b48d1474404a71fbfd5928c388df388efc/deepctl_cmd_keys-0.5.0.tar.gz"
-    sha256 "4d71d0ac6be0c046b29d1634f2bb83746355399d3e7199f3a51d0983c3a43bfd"
+    url "https://files.pythonhosted.org/packages/62/77/40af4c39cf92c7780755e55a6a5d6abced192574b52f555a5e644bdfa983/deepctl_cmd_keys-0.5.1.tar.gz"
+    sha256 "ceea38ba66dbbf8c699f3d4798823306347357460c24a53c778ab211ccd91806"
   end
 
   resource "deepctl-cmd-listen" do
-    url "https://files.pythonhosted.org/packages/bf/f5/f32311c52d862bf4271caf3be456e24ae932f3df926217fd34fa4e3f05c9/deepctl_cmd_listen-0.5.0.tar.gz"
-    sha256 "b1a933c77e77bbba3e63965d01f1e6ed2e04035d9796e39cf8b8f8c5726f4cef"
+    url "https://files.pythonhosted.org/packages/ce/f3/c415a8ed15962476f720c2d9f2f0290ecfa3dba5997913bcdb40f7fa62ef/deepctl_cmd_listen-0.5.1.tar.gz"
+    sha256 "ca957c62e625b0274aaff4b24bd804fbd4bb3360eea035517b30fe1bd5ae5fc6"
   end
 
   resource "deepctl-cmd-login" do
-    url "https://files.pythonhosted.org/packages/b8/2c/4da1798a6d5e4814a2e6189df112f905a27017e897ad81afeaa5df6c1d99/deepctl_cmd_login-0.5.0.tar.gz"
-    sha256 "8263abee9658b4a9866c6b3d0f7c5342e53a77fe9789c50742d405061a5653a5"
+    url "https://files.pythonhosted.org/packages/c3/08/1efac2971cad91cfef31887a8c0a3cf88a2e38e62b11a9c15132cb576e0a/deepctl_cmd_login-0.5.1.tar.gz"
+    sha256 "3b64f2a09443f7a6f22563cd5047937a23a77729e76c10799e65e5bf8abb2b01"
   end
 
   resource "deepctl-cmd-mcp" do
-    url "https://files.pythonhosted.org/packages/67/ad/7b169fe6e4aeae2ef4aacbc84489c16d09431539a0a7435897ba87b278bc/deepctl_cmd_mcp-0.5.0.tar.gz"
-    sha256 "bd71bcc90aca60cdf85e46ecfc94ba52534668f0e275f77986a8fa260aac975f"
+    url "https://files.pythonhosted.org/packages/a4/3c/9eed22a720f3fec66ebb92d596ad73bfbe078ad4ddd482822aafe051c1b6/deepctl_cmd_mcp-0.5.1.tar.gz"
+    sha256 "26fda50a81846a4d5d52c4bbf256be0840afe30b31bf53f18419302944f4c4d5"
   end
 
   resource "deepctl-cmd-members" do
-    url "https://files.pythonhosted.org/packages/2f/2e/69913deb77fde29d0a3c3d391fe1f74607e52cf6a53a7dca348f20dfa31d/deepctl_cmd_members-0.5.0.tar.gz"
-    sha256 "755651158fa457e9ce70f1ea32206a8c1ddeb8fcfff403b135ecbc1697f44876"
+    url "https://files.pythonhosted.org/packages/33/92/b6836e53bfd05c3d1533a645d902b50d12acbc0c6bbcbbcba76b06c3d4ee/deepctl_cmd_members-0.5.1.tar.gz"
+    sha256 "921f7de33a27158bacbc8619d012927c9dd1162d816d0b35f8b2a8c80fdb95ee"
   end
 
   resource "deepctl-cmd-models" do
-    url "https://files.pythonhosted.org/packages/7c/b0/a794de27d9c3a98db971a15aaa77c798253db24e52ef3f34098cc69892be/deepctl_cmd_models-0.5.0.tar.gz"
-    sha256 "8151b275e2b2a1d0e35b0c443188fdbcdfa0447b82c7647381c69ed64dcf8bba"
+    url "https://files.pythonhosted.org/packages/eb/61/f228867c8037018ccde20f07f5aeab40057013c446f27f788066381b9c37/deepctl_cmd_models-0.5.1.tar.gz"
+    sha256 "01d0b34c5cbaa867a708693a17ddce3636c367c56da671b247d414052d85c613"
   end
 
   resource "deepctl-cmd-plugin" do
-    url "https://files.pythonhosted.org/packages/6f/d9/e68cae7ecda6c242bbff371d2e893a35e6747807b80ad903c6ca9a6d8ed5/deepctl_cmd_plugin-0.5.0.tar.gz"
-    sha256 "3972cc30039aca8fc6d11b670398c5e6762551aa953a0d1659b27d4168977523"
+    url "https://files.pythonhosted.org/packages/7d/de/62448a856b6f245eab72a4b45df5196f52fbfe10c393a3214c34fc07d785/deepctl_cmd_plugin-0.5.1.tar.gz"
+    sha256 "63c82cb2f4d07623371f826a2c0c400cd69a88560406c9e47a18aed7cf09f4f7"
   end
 
   resource "deepctl-cmd-projects" do
-    url "https://files.pythonhosted.org/packages/ad/4a/6caa025062994a983a9d28249da262042a0c42febc6406d72d7b87e8831d/deepctl_cmd_projects-0.5.0.tar.gz"
-    sha256 "e05c47b394eaadd2a60dbaa9cfd076843239a7bcebc16d05cee18d811f52de4d"
+    url "https://files.pythonhosted.org/packages/91/0c/4da87933b886fb9238f8c137b096e659f08050092dc8012b38f616e53088/deepctl_cmd_projects-0.5.1.tar.gz"
+    sha256 "f0adc19f4c821c878cd856672dcf3a911b5e969c01b54fde8b9e96ab92a60457"
   end
 
   resource "deepctl-cmd-read" do
-    url "https://files.pythonhosted.org/packages/04/01/7ca77565ca00b4d9cc3b1642b55411afe3e19ec7baf27160e9450f416d7f/deepctl_cmd_read-0.5.0.tar.gz"
-    sha256 "b1a2a98b4f09564fda2b3108f4e04f14ce1da22e05809a8e5ecacef53e4b382b"
+    url "https://files.pythonhosted.org/packages/12/16/ee9988984704932f7784ea083f62b85c96ac47e973ca973b559198bf15ba/deepctl_cmd_read-0.5.1.tar.gz"
+    sha256 "08238d0c5b4b9e9d519b793f2d94aada30fb4572ff2390caf5b5c2c5c7493551"
   end
 
   resource "deepctl-cmd-requests" do
-    url "https://files.pythonhosted.org/packages/95/18/b7b4cfbbbf22ab4dffd747b11ed3a898538d04bb4db11c4d7f1d6f9f87ce/deepctl_cmd_requests-0.5.0.tar.gz"
-    sha256 "93d9b3d4d6cbb9434755b06b3c629e468063cd3dfdedf2146a858bc9d261a1c2"
+    url "https://files.pythonhosted.org/packages/fa/49/175f7a74b225108ee7de95b1c0de226efb913522afffa8160b78bf2775d6/deepctl_cmd_requests-0.5.1.tar.gz"
+    sha256 "0c9d4e8ed0f12c90f7f40fd80a80f44885ec034730e9f17c071e2f7989c0ce5e"
   end
 
   resource "deepctl-cmd-skills" do
-    url "https://files.pythonhosted.org/packages/b9/77/323ee9db5b7b934463f712a738f5c0db2f16ddab240f2d9a4cb6312b6709/deepctl_cmd_skills-0.5.0.tar.gz"
-    sha256 "47fd9aa8d354df62b7597864c4b8ab2712600f795255a384e3a4c27198685737"
+    url "https://files.pythonhosted.org/packages/1d/83/3a4f919dadf53f0d923aac4476a28fa5c4900e9022ed62adb8a47049d76d/deepctl_cmd_skills-0.5.1.tar.gz"
+    sha256 "4c313766aac083ea682891386cc15e643e1f76ccebfdad7254cb3d3635b8a76f"
   end
 
   resource "deepctl-cmd-speak" do
-    url "https://files.pythonhosted.org/packages/25/d1/2769ea83e70fb2b079fa49963abe0f5ca892c78b7db86bbfbaba3adcc5a9/deepctl_cmd_speak-0.5.0.tar.gz"
-    sha256 "ce25c3c71b37c20eb74a1140701b7b792753db3570401df69a13215cb05ea09b"
+    url "https://files.pythonhosted.org/packages/13/6f/64b3c7a255502369c8e35d48dc0edf3b5178886c97c77ec0000728ff7a39/deepctl_cmd_speak-0.5.1.tar.gz"
+    sha256 "5e74f0a27a5cf67032a9e3f77bf484d180f4c510698aa7b71bd40309fd979769"
   end
 
   resource "deepctl-cmd-transcribe" do
-    url "https://files.pythonhosted.org/packages/54/2d/f716e29e95815cdd2339cac2cbb8b1d58a91eedc3e02e0072b0d584edb14/deepctl_cmd_transcribe-0.5.0.tar.gz"
-    sha256 "02393c3f4fc091e06896d35d050900929263b8320232db1d3df421935c77a495"
+    url "https://files.pythonhosted.org/packages/5e/0f/9aca88d2d58b2b552dc3a34a1d718f1e5b5cb4e18cd16902076cc04c7d31/deepctl_cmd_transcribe-0.5.1.tar.gz"
+    sha256 "b70a9b609c2293f383104041c266f9c0059808d489e1f80c53d3a15942f76e07"
   end
 
   resource "deepctl-cmd-update" do
-    url "https://files.pythonhosted.org/packages/8a/61/314f6b44c4b612ae2b85bed10de5b23e1dfe916bb964e2097c7c6d97d052/deepctl_cmd_update-0.5.0.tar.gz"
-    sha256 "5699d2dacadf7bcb500c26e67b5c9d8edb5c93b45c54bb1f159b6d229ae57a9c"
+    url "https://files.pythonhosted.org/packages/46/6b/d18ffaa41febd26b110f16ed4a6a11a04e09f577babb0f57c03ec8c82103/deepctl_cmd_update-0.5.1.tar.gz"
+    sha256 "4cf7d14c6a66412dfc81a1ef3c241d1d2bb732b0b39584e96baea82848955f6f"
   end
 
   resource "deepctl-cmd-usage" do
-    url "https://files.pythonhosted.org/packages/fb/3d/d9cd3d7bdf040c44fcfeb30ec01b1e694e30924daf2aea302aebbd1277a9/deepctl_cmd_usage-0.5.0.tar.gz"
-    sha256 "58f12fe43ffaebb13a2f1f4be16957cbf953a25be91406c90c2d99350279298c"
+    url "https://files.pythonhosted.org/packages/1f/d9/27dcd702868b8120f948e75abe00a5dba3e95b04f85ed76406e440f18212/deepctl_cmd_usage-0.5.1.tar.gz"
+    sha256 "e5fc212892842c39fc1ae1f2002260f76cc1abdb3f7ea70d50de12e552ddf96d"
   end
 
   resource "deepctl-core" do
-    url "https://files.pythonhosted.org/packages/ae/93/469df212ccc15d73c79e461b7c0f96f2f1532275ee208875625b67fdbff5/deepctl_core-0.5.0.tar.gz"
-    sha256 "f06679b14f89f95c20c440386055468aa6d8c97806b149dbaf82111ac8cd5f10"
+    url "https://files.pythonhosted.org/packages/1f/19/80f3f2297bc62e42972593239334e6f7bad16116aa4caa6690f937cd0cbf/deepctl_core-0.5.1.tar.gz"
+    sha256 "8d9a20020eceb0a14f62b7e2ad6fd663646801d806e5f4c1af8339589ec2a0c3"
   end
 
   resource "deepctl-shared-utils" do
-    url "https://files.pythonhosted.org/packages/40/77/478ff24aa977d4922d3c45758ab6196f5bf2cbea9cf362eb22c7cb35aee6/deepctl_shared_utils-0.5.0.tar.gz"
-    sha256 "3fdc53c6f4b80944fa84e06ca9fb69f51fd27edf3ee73e6b0f98e976f13c6cfb"
+    url "https://files.pythonhosted.org/packages/7a/95/d4dcc6cd8bf4004388720c30cdbec9dc537eb8189577e7854f3bda1e899c/deepctl_shared_utils-0.5.1.tar.gz"
+    sha256 "842bbbec7a1c6f1c210d795430729449befdf1677836cd66c19caf811d5f4902"
   end
 
   resource "deepctl-telemetry" do
-    url "https://files.pythonhosted.org/packages/78/4b/41d1b4b9d45c5ccaede20a10d9bdf036ea9585d02198184466c2952933fe/deepctl_telemetry-0.5.0.tar.gz"
-    sha256 "cb47184a8872d496dbc104ee84d8331dbec41adc5f010de9c60fc4f94e474363"
+    url "https://files.pythonhosted.org/packages/d1/d9/7185c9c6592dc4665d5a1dcac77d3eef63557aad7f5290a8924c546850ce/deepctl_telemetry-0.5.1.tar.gz"
+    sha256 "c259ccdeddef517ebca6c3bc30d370c233e1766bbf7de010b94968e98b71ee12"
   end
 
   resource "deepgram-captions" do
@@ -218,8 +218,8 @@ class Deepgram < Formula
   end
 
   resource "deepgram-sdk" do
-    url "https://files.pythonhosted.org/packages/24/2a/657f471495766961fc89f1c4dce94c0c0065272d7c65037e0a8e69cd59a5/deepgram_sdk-7.19.0.tar.gz"
-    sha256 "e92416b33abcfb7146be7d894e7d8f9b4e8ad8dbbc2ddb4fc65989eff0be401a"
+    url "https://files.pythonhosted.org/packages/c2/46/75f0cfde69df5993e5445404dd33d22296af0e89df945fd19acb21f595bc/deepgram_sdk-7.24.0.tar.gz"
+    sha256 "5b8d9c418841e4794176bfca31638c25adef4494b1313cabba625557fb032be1"
   end
 
   resource "h11" do
@@ -233,8 +233,8 @@ class Deepgram < Formula
   end
 
   resource "httpx" do
-    url "https://files.pythonhosted.org/packages/b1/df/48c586a5fe32a0f01324ee087459e112ebb7224f646c0b5023f5e79e9956/httpx-0.28.1.tar.gz"
-    sha256 "75e98c5f16b0f35b567856f597f06ff2270a374470a5c2392242528e3e3e42fc"
+    url "https://files.pythonhosted.org/packages/9a/d5/b4d2c4d397b7c0222635cd069098f232fb5cba31f6749e77b339e263b52c/httpx-0.29.0.tar.gz"
+    sha256 "700928ee6c1f4213795e67c47eba8f8553639069fea89199f71d654e38edc593"
   end
 
   resource "httpx-sse" do
@@ -243,8 +243,8 @@ class Deepgram < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz"
-    sha256 "a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44"
+    url "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a662a5abf646d95a02/idna-3.22.tar.gz"
+    sha256 "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
   end
 
   resource "jaraco.classes" do
@@ -283,8 +283,8 @@ class Deepgram < Formula
   end
 
   resource "markdown-it-py" do
-    url "https://files.pythonhosted.org/packages/16/fc/cee2c45553c9a9bf77d8b0c391560c556d7ed756b1f0bb35eb5d48db09ea/markdown_it_py-4.3.0.tar.gz"
-    sha256 "91a58fa5b72c71a40cf7177250fd767480d7a2bb3ac426ccfb76fb90305fdaaa"
+    url "https://files.pythonhosted.org/packages/d6/42/7307c420a8571c10f5a10ecc9f5cccbb433093f4ba69e03f32efb09e05e6/markdown_it_py-4.4.0.tar.gz"
+    sha256 "fd3818d620986c906b06e15cd8d2013a55fe58c948ce1fe6f2ebf926145a0503"
   end
 
   resource "mcp" do
@@ -303,13 +303,13 @@ class Deepgram < Formula
   end
 
   resource "packaging" do
-    url "https://files.pythonhosted.org/packages/7d/fa/3944b40b07da9ce895c0e6303a5ab7d53da063554f534556b134a54d6093/packaging-26.3.tar.gz"
-    sha256 "94edc256424af38762eb31306eed28beb9f0efc50a8837492c9d6fd6004aed79"
+    url "https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz"
+    sha256 "c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a"
   end
 
   resource "platformdirs" do
-    url "https://files.pythonhosted.org/packages/d7/9a/8475be631fb33ca1466915e70fd594c42a4e84b512db650eaa14f90fe75d/platformdirs-4.14.5.tar.gz"
-    sha256 "32e9921db7385aa8169bee4fe9501923e5715ba9fb7ea3b9c69b0d8e0639f7a1"
+    url "https://files.pythonhosted.org/packages/b8/8d/c3b0840a40572d99481fdec63432d5c628be59b9757f1c94252c6196a8b6/platformdirs-4.16.0.tar.gz"
+    sha256 "95b650a05a7ff99a7b1dc618e19ae3fd4711431d0bd42fef3ece7d4014b6a2ef"
   end
 
   resource "pycparser" do
@@ -318,18 +318,18 @@ class Deepgram < Formula
   end
 
   resource "pydantic" do
-    url "https://files.pythonhosted.org/packages/b4/fc/1203d011145c98ddce3cd2f505bb54375ef8d43223053df6bfcf3c746f46/pydantic-2.14.3.tar.gz"
-    sha256 "1054f237f4d4733e5a30e1e2333bd33a2004ab9ab1510bd053a9a31bb48e232d"
+    url "https://files.pythonhosted.org/packages/8e/25/3ec212432a6031b65f043eaca9c820ddf87c0d0aa330023e64f79fcb5db6/pydantic-2.14.4.tar.gz"
+    sha256 "7c19f1d46f8accf55a4617a6116e1ade64840870f397b846a2c53fb9019414ba"
   end
 
   resource "pydantic_core" do
-    url "https://files.pythonhosted.org/packages/9c/0f/34f9ce4ba701dd0b815033ef94d99b56f66200e578ee6052aa3ac26f064e/pydantic_core-2.50.4.tar.gz"
-    sha256 "aead3b74b68396bf0feab5d57e050b730ded7df55853c1e048a87e00aaf033c6"
+    url "https://files.pythonhosted.org/packages/fb/63/0ceb815a7762576027ce388544c573d440574f95afb1302a2496b96db548/pydantic_core-2.50.5.tar.gz"
+    sha256 "1e740886083ff95530d694e6a3f09ed914bcf92a496d16acd307c6c3484fc36d"
   end
 
   resource "pydantic-settings" do
-    url "https://files.pythonhosted.org/packages/59/28/227c843eedd29bd78e132e5aafa420d83154b10465c312f9c21ff2eaf77d/pydantic_settings-2.16.3.tar.gz"
-    sha256 "10e36f616623ebb586c05ca3d3cd22927146869db413d4f14c20c514442a1337"
+    url "https://files.pythonhosted.org/packages/5b/4f/bc9ffaa137ad0f0b0391632531e089cb0a6cfc879d7ef3185cfc00af60ab/pydantic_settings-2.16.4.tar.gz"
+    sha256 "673acf91cd87e608bdebb9fe45796ba643714357299f9484642d5601b145b508"
   end
 
   resource "Pygments" do
@@ -348,13 +348,13 @@ class Deepgram < Formula
   end
 
   resource "python-multipart" do
-    url "https://files.pythonhosted.org/packages/9f/b7/15b905f6142a9a8a68f66900788da1a32e4d4254452783b37ad1eccb0506/python_multipart-0.0.33.tar.gz"
-    sha256 "b8112424a6abd162ec08d390565dd113ad699f2fe6fef3c987b8bbcbfe9e390d"
+    url "https://files.pythonhosted.org/packages/fa/17/7e96d50b03f937bdd5702269da3c680d4fcd483f29d7caa6a38696332743/python_multipart-0.0.37.tar.gz"
+    sha256 "fb853e2f2e160cd6139a296c638bb656ab78c5fd37ae07b73e50801b7d936808"
   end
 
   resource "PyYAML" do
-    url "https://files.pythonhosted.org/packages/05/8e/961c0007c59b8dd7729d542c61a4d537767a59645b82a0b521206e1e25c2/pyyaml-6.0.3.tar.gz"
-    sha256 "d76623373421df22fb4cf8817020cbb7ef15c725b9d5e45f17e189bfc384190f"
+    url "https://files.pythonhosted.org/packages/e8/84/61687654a726c5a28b92f74c70745ee9bf769167e0222135399fe183abbe/pyyaml-6.0.5.tar.gz"
+    sha256 "0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4"
   end
 
   resource "referencing" do
@@ -383,8 +383,8 @@ class Deepgram < Formula
   end
 
   resource "sentry-sdk" do
-    url "https://files.pythonhosted.org/packages/d2/95/121b20d75e738d249a0e26e6476a2acb178673e8228002748fc0cd85ce55/sentry_sdk-2.75.0.tar.gz"
-    sha256 "c38ac2d4b2435c11da821e173bb9d9088c98f41ae92f559ce0e424170a8e1a29"
+    url "https://files.pythonhosted.org/packages/e7/e1/9c0a6e8450d3ecd14f20685d777bef7b6b4a749b0b5bdfaa2320b03fb16e/sentry_sdk-2.78.0.tar.gz"
+    sha256 "225c677475350236a42a8ba4207b9635728ced91030fb3becfdc111dfbd1db97"
   end
 
   resource "sounddevice" do
@@ -393,13 +393,13 @@ class Deepgram < Formula
   end
 
   resource "sse-starlette" do
-    url "https://files.pythonhosted.org/packages/41/43/a232e3cd804293bd4f6d01e8895bc0f6f83ea148d712baf9d783c7d93d23/sse_starlette-3.7.0.tar.gz"
-    sha256 "326416da2ab52e9a41b3f409d3ff897eda45aa68c9f3b7b17d0913aab8d219c3"
+    url "https://files.pythonhosted.org/packages/e5/74/65d52700401033bd2a0f230f92d909c66e08057a8adbe910acf5ad77bce0/sse_starlette-4.0.1.tar.gz"
+    sha256 "9c17694696fc98f91a5bf2b358c9e2d6c9269e44ad452f4f8feb5c124dcc9e38"
   end
 
   resource "starlette" do
-    url "https://files.pythonhosted.org/packages/48/bb/3d8757f21e9a53d9035c9eb039a777047139a16bfdbedfc7a58241c3d914/starlette-1.10.0.tar.gz"
-    sha256 "b8399098d4c1e3522734f7235dc79b1fc967f96cf139c81e0fa30479e0685f9b"
+    url "https://files.pythonhosted.org/packages/0d/e7/b4198ec92a1126496adac10adad7b7dbfdd89177adc8d836d0c920113676/starlette-1.11.0.tar.gz"
+    sha256 "ca68fc7a0d5d20a43b12f006f184b6a4d92f4b02dbf0c5a473b17ab3535758fa"
   end
 
   resource "toml" do
@@ -418,13 +418,13 @@ class Deepgram < Formula
   end
 
   resource "urllib3" do
-    url "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz"
-    sha256 "63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63"
+    url "https://files.pythonhosted.org/packages/d4/a4/bbf89623456fed491a6620fb1983795ae40d3bdd29baa3816895f4047240/urllib3-2.8.1.tar.gz"
+    sha256 "e7d3300530d62cdca7358781619e2d9ec169098e948ec0a2c5bef45b652f6b95"
   end
 
   resource "uvicorn" do
-    url "https://files.pythonhosted.org/packages/da/34/30e9280707135d2cfc589dfff3cb796bd07a3aeb1a3e415ba09dd89d7bb4/uvicorn-0.54.0.tar.gz"
-    sha256 "a2e33cbfaa0306f8e6b0c13e0cb89d7d7a2da3e62b90c66e18c33d9807b28620"
+    url "https://files.pythonhosted.org/packages/2c/8f/89bff6f7703a2663a234374ee3ae9ec6b99815cb4cfbec2b9f78f781b749/uvicorn-0.58.0.tar.gz"
+    sha256 "fa388b2da85283ab6fe2d656cff2c5e067c510b10db907ef71b5903deca4c62f"
   end
 
   resource "websockets" do
